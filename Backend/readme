@@ -1,0 +1,17 @@
+1. Login API ka flow samjho
+
+User Login Request
+       |
+Email + Password
+       |
+User.findOne()
+        |
+Email database mein check hoga
+        |
+bcrypt.compare()
+         |
+Password verify hoga
+        |
+jwt.sign()
+      |
+JWT token generate hoga
